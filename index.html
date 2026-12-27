@@ -9,9 +9,12 @@
 <!-- The animated beam, lens, number ticker, kinetic text, interactive hover button, scroll progress and blur fade
 are adapted from Magic UI, https://github.com/magicuidesign/magicui
 
-MIT License
+The architectural background of the sample villa is by LV Design Studio, rescaled and simplified.
+
+MIT License (both)
 
 Copyright (c) Magic UI
+Copyright (c) 2026 Palanisami Govindasamy
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -74,7 +77,7 @@ nav a:hover,nav a[aria-current]{box-shadow:inset 0 -4px 0 var(--ink)}
 .build{background:#eef0f1}
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
 figure{margin:0}
-.duo.b{margin-top:36px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.duo.b{margin-top:36px;grid-template-columns:repeat(3,minmax(0,1fr))}.pack{align-self:center;grid-column:span 2}.pack figcaption{max-width:60ch}
 .shot{display:block;width:100%;padding:0;border:0;background:#fff;cursor:zoom-in;border-radius:6px;overflow:hidden}
 .shot img{width:100%;aspect-ratio:4/3;object-fit:contain}
 .shot.fill{background:#000}.shot.fill img{object-fit:cover}
@@ -195,7 +198,7 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
 }
 @media(max-width:620px){
  .site{grid-template-columns:minmax(0,1fr)}
- .duo,.duo.b,.fuse .duo{grid-template-columns:minmax(0,1fr)}
+ .duo,.duo.b,.fuse .duo{grid-template-columns:minmax(0,1fr)}.pack{grid-column:auto}
  .parts span{font-size:13px;padding:4px 6px}
  dl div{grid-template-columns:minmax(0,1fr)}
 }
@@ -251,10 +254,8 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
   <figure><button class="shot"><img loading="lazy" src="img/villa-lux.webp" width="1083" height="900" alt="Colour map of light levels in each ground floor room"></button><figcaption><b>Light level check</b>Calculated point by point. Every room meets its target.</figcaption></figure>
   <figure><button class="shot"><img loading="lazy" src="img/villa-power.webp" width="1800" height="1359" alt="Ground floor power layout with socket and air conditioning circuits"></button><figcaption><b>Power layout</b>Sockets, air conditioning, kitchen and boards.</figcaption></figure>
   <figure><button class="shot fill"><img loading="lazy" src="img/majlis.webp" width="1200" height="675" alt="Render of the majlis with chandelier, downlights and ceiling cove"></button><figcaption><b>Majlis</b>Chandelier, downlights and a lit ceiling cove.</figcaption></figure>
-  <figure><button class="shot"><img loading="lazy" src="img/office-light.webp" width="1800" height="1354" alt="Lighting layout of a small office"></button><figcaption><b>Office fit-out, about 69 m²</b>LED panels designed for 500 lux at the desks.</figcaption></figure>
-  <figure style="align-self:center"><figcaption><b>What a design package holds</b>AutoCAD and PDF drawings, load and panel schedules, cable and voltage drop checks, a bill of quantities and a design report. It is prepared for review and stamping by a licensed engineer.</figcaption></figure>
+  <figure class="pack"><figcaption><b>What a design package holds</b>AutoCAD and PDF drawings, load and panel schedules, cable and voltage drop checks, a bill of quantities and a design report. It is prepared for review and stamping by a licensed engineer.</figcaption></figure>
  </div>
- <p class="note">Sample projects. Architectural backgrounds: villa by LV Design Studio, © 2026 Palanisami Govindasamy, MIT licence; office from floorplan-to-dxf-benchmark by AIWaveRider42, CC BY 4.0, rescaled and simplified. In the renders, architecture and furniture are indicative.</p>
 </div></section>
 
 <section class="built" id="drones"><div class="in">
