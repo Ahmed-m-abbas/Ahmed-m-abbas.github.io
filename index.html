@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Abbas</title>
+<meta name="description" content="Portfolio of Ahmed Abbas, electrical engineer: building electrical design, a power line inspection drone, Fuse solar design software and robotics videos.">
+<meta name="theme-color" content="#e2f53a">
+<!-- The animated beam, lens, number ticker, kinetic text, interactive hover button, scroll progress and blur fade
+are adapted from Magic UI, https://github.com/magicuidesign/magicui
+
+MIT License
+
+Copyright (c) Magic UI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:400 800;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--vis:#e2f53a;--ink:#15191c;--soft:#515a60;--line:#cfd5d8;--navy:#0b2644;--sun:#f4a524;--cream:#f9f3db;}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:48px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(48px,8.2vw,116px);letter-spacing:-.03em;line-height:.92}
+h2{font-size:clamp(32px,4.4vw,56px);letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.25}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+section,footer{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.head{display:grid;gap:18px;margin-bottom:clamp(28px,4vw,52px)}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;border-radius:4px}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{position:relative;background:var(--vis);padding-top:0;padding-bottom:0;overflow:hidden;isolation:isolate}
+nav{position:sticky;top:0;z-index:5;background:var(--vis);padding:0 max(5vw,20px)}
+nav .in{display:flex;gap:6px 26px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;display:flex;align-items:center;min-height:48px;font-weight:600;font-size:16px;text-decoration:none;box-shadow:inset 0 0 0 var(--ink)}
+nav a:hover,nav a[aria-current]{box-shadow:inset 0 -4px 0 var(--ink)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:24px;min-height:min(78vh,760px);padding-bottom:32px}
+.stage .lead{margin:26px 0 30px;max-width:34ch;font-weight:500}
+.stage>img{width:118%;max-width:none;mix-blend-mode:multiply;justify-self:end;margin-right:-4%}
+@keyframes hover{50%{translate:0 -14px}}
+.stage>img{animation:hover 5s ease-in-out infinite;transition:rotate .3s ease-out}
+.wires{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke:var(--ink);-webkit-mask:linear-gradient(90deg,#0000 36%,#000 56%);mask:linear-gradient(90deg,#0000 36%,#000 56%)}
+
+.now .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.now img{width:100%;border-radius:6px}
+.now p{margin-top:20px}
+
+.build{background:#eef0f1}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+figure{margin:0}
+.duo.b{margin-top:36px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.shot{display:block;width:100%;padding:0;border:0;background:#fff;cursor:zoom-in;border-radius:6px;overflow:hidden}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:contain}
+.shot.fill{background:#000}.shot.fill img{object-fit:cover}
+figcaption{padding-top:12px;font-size:16px;color:var(--soft)}
+figcaption b{display:block;color:var(--ink);font-size:18px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:44px 0;padding:0;list-style:none}
+.nums b{display:block;font-size:clamp(30px,3.8vw,50px);font-stretch:112%;line-height:1.1;letter-spacing:-.02em}
+.nums span{font-size:16px;color:var(--soft)}
+.note{margin-top:36px;font-size:15px;color:var(--soft);max-width:92ch}
+
+.insp .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.insp p{margin-top:20px}
+.parts{position:relative;padding:36px 0 44px}
+.parts img{width:100%}
+.parts span{position:absolute;font-size:15px;font-weight:600;line-height:1.2;background:var(--vis);padding:5px 9px;border-radius:3px;white-space:nowrap}
+
+.built{background:#000;color:#fff;padding-block:clamp(40px,5vw,72px)}
+.built .in{max-width:1440px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px;align-items:center}
+.built p{margin-top:20px}.built .shot{background:#000}.built .shot img{aspect-ratio:auto}
+.field{position:relative;padding:0;color:#10273a}
+.field>img{width:100%;height:clamp(560px,62vw,900px);object-fit:cover;object-position:50% 30%}
+.field .in{position:absolute;inset:clamp(40px,5vw,80px) max(5vw,20px) auto}
+.field h2,.field p{max-width:min(33vw,480px)}.field h2{font-size:clamp(32px,3.7vw,56px)}.field p{margin-top:18px}
+.fuse{background:var(--navy);color:#fff}
+.fuse .head{grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.logo{background:var(--cream);padding:30px 34px;border-radius:6px}.logo img{width:clamp(190px,22vw,290px)}
+.fuse .head p{margin-top:18px}
+.fuse .shot img{aspect-ratio:auto}
+.fuse figcaption{color:#c3cfdc}.fuse figcaption b{color:#fff}
+.fuse .duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sub{font-size:clamp(24px,2.4vw,32px);margin-bottom:22px}
+.site{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr) minmax(0,1fr);gap:24px;margin-bottom:clamp(40px,6vw,72px)}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-content:start}.wide{grid-column:1/-1}.fuse .shots figure:not(.wide) img{aspect-ratio:16/9}
+.fuse video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:6px;background:#000}
+.wall{position:relative;aspect-ratio:9/16;border-radius:6px;overflow:hidden;background:#000}.wall>img:not(.stamp){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wall .after{opacity:0;transition:opacity .3s}.wall.on .after{opacity:1}
+.wall .stamp{position:absolute;width:44%;right:3%;bottom:3%;opacity:0;scale:2.2;filter:drop-shadow(0 4px 8px #0007)}.wall.on .stamp{opacity:1;scale:1;transition:opacity .15s .55s,scale .22s cubic-bezier(.5,0,1,1) .5s}
+.site .ctl button{width:100%;background:var(--cream);border-color:var(--cream);color:var(--navy)}.site .ctl button[aria-pressed=true]{background:var(--sun);border-color:var(--sun)}
+.site .ctl+figcaption{margin-top:12px}
+
+.chan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,4vw,64px);align-items:center;margin-bottom:clamp(36px,4vw,56px)}.chan .lead{margin-top:16px}.chan .btn{margin-top:26px}
+.chan video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;background:#000}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:0 0 34px}
+.vids a{text-decoration:none;font-weight:600;line-height:1.35}
+.vids a:hover{text-decoration:underline}
+.vids img{width:100%;border-radius:6px;margin-bottom:12px}
+.more{list-style:none;padding:0;margin:0 0 34px;border-top:2px solid var(--ink)}
+.more a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid var(--line);text-decoration:none}
+.more a:hover{text-decoration:underline}
+
+.path{background:var(--ink);color:#fff}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px 24px;padding:20px 0;border-top:1px solid #49525a}
+dt{color:#c5ccd1}dd{margin:0;font-size:20px;line-height:1.35;font-weight:600}
+dd span{display:block;font-size:16px;font-weight:400;color:#c5ccd1}
+
+footer{background:var(--vis)}
+footer .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 64px;align-items:end}
+footer .lead{margin:18px 0 28px}
+address{font-style:normal;display:grid}
+address a{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;min-height:56px;border-top:2px solid var(--ink);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+address a:hover{text-decoration:underline}
+address span{font-weight:400}
+
+.shell{position:relative;border-radius:6px;overflow:hidden;background:#000}
+.shell svg{width:100%;height:auto}
+.room{cursor:pointer;outline:none}.room image{opacity:0;transition:opacity .35s}.room.on image{opacity:1}
+.room path{fill:transparent;stroke:transparent;stroke-width:5}.room:hover path,.room:focus-visible path{stroke:var(--vis)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.ctl button{font:inherit;font-size:16px;font-weight:600;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:4px;background:none;color:inherit;cursor:pointer}
+.ctl button:hover{background:#0001}.ctl button[aria-pressed=true]{background:var(--vis)}
+.ctl button.go{background:var(--ink);color:#fff}
+.read{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;margin-top:16px}
+.read b{font-size:clamp(28px,3.4vw,44px);font-stretch:112%;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+
+dialog{border:0;padding:0;width:min(96vw,1800px);height:94vh;max-width:none;max-height:none;background:#fff;color:var(--ink);border-radius:6px}
+dialog::backdrop{background:#000c}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 8px 8px 18px;font-weight:600}
+.bar div{display:flex;gap:8px}.bar button{font:inherit;min-height:44px;padding:0 20px;border:0;border-radius:4px;background:var(--ink);color:#fff;cursor:pointer}
+.pan{overflow:auto;background:#fff}
+.pan img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.pan img.big{width:2200px;height:auto;max-width:none;cursor:zoom-out}
+
+/* adapted from Magic UI */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.prog{position:absolute;inset:0 0 auto;height:4px;background:var(--ink);transform:scaleX(0);transform-origin:0 0}
+.kin span{display:inline-block;white-space:nowrap}
+.kin i{display:inline-block;font-style:normal;font-stretch:104%;transition:font-stretch .4s,padding .4s;animation:kin .7s cubic-bezier(.16,1,.3,1) backwards;animation-delay:calc(var(--i)*45ms)}
+.kin i:hover{font-stretch:125%;padding-inline:.05em}
+.kin i:hover+i,.kin i:has(+i:hover){font-stretch:116%;padding-inline:.02em}
+@keyframes kin{from{font-stretch:62%;font-weight:400;opacity:0}}
+.ih{position:relative;overflow:hidden;gap:10px;isolation:isolate;--fill:#fff}
+#robofeat .ih{--fill:var(--vis)}
+.ih::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--fill);z-index:-1;transition:scale .4s}
+.ih span{transition:translate .3s,opacity .3s}
+.ih::after{content:attr(data-t) "  \2192";content:attr(data-t) "  \2192" / "";position:absolute;inset:0;display:grid;place-items:center;color:var(--ink);translate:48px 0;opacity:0;transition:translate .3s,opacity .3s}
+.ih:is(:hover,:focus-visible)::before{scale:80}
+.ih:is(:hover,:focus-visible) span{translate:48px 0;opacity:0}
+.ih:is(:hover,:focus-visible)::after{translate:0;opacity:1}
+.shot{position:relative}
+.lens{position:absolute;width:210px;height:210px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 0 0 3px var(--ink),0 8px 24px #0005;pointer-events:none;animation:lens .12s}
+.lens .big{position:absolute;max-width:none;aspect-ratio:auto}
+@keyframes lens{from{opacity:0;scale:.6}}
+.fade{opacity:0;filter:blur(6px);translate:0 10px}
+.fade.in-view{opacity:1;filter:none;translate:0;transition:opacity .5s ease-out var(--d,0s),filter .5s ease-out var(--d,0s),translate .5s ease-out var(--d,0s)}
+
+@media(max-width:860px){
+ .stage{grid-template-columns:minmax(0,1fr);padding-top:36px;gap:8px;min-height:0}
+ .wires{top:auto;height:56%;-webkit-mask:none;mask:none}
+ .stage>img{width:108%;margin-right:-6%}
+ .field .in{position:static;width:100%;padding:48px max(5vw,20px) 28px}.field{display:flex;flex-direction:column-reverse;background:#a9c8ec}.field h2,.field p{max-width:none}.field>img{height:auto}
+ .now .in,.built .in,.insp .in,.fuse .head,footer .in{grid-template-columns:minmax(0,1fr)}
+ .site{grid-template-columns:repeat(2,minmax(0,1fr))}.shots{grid-column:1/-1}
+ .logo{justify-self:start}
+ .chan{grid-template-columns:minmax(0,1fr)}
+ .nums,.vids{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .site{grid-template-columns:minmax(0,1fr)}
+ .duo,.duo.b,.fuse .duo{grid-template-columns:minmax(0,1fr)}
+ .parts span{font-size:13px;padding:4px 6px}
+ dl div{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.room image{transition:none}.stage>img,.kin i,.lens{animation:none!important}.wall *{transition:none!important}.kin i,.ih::before,.ih::after,.ih span{transition:none}}
+@media print{.fade{opacity:1;filter:none;translate:0}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="prog" id="prog"></div><div class="in"><a href="#buildings">Buildings</a><a href="#drones">Drones</a><a href="#fuse">Fuse</a><a href="#robofeat">YouTube</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" style="padding-inline:max(5vw,20px)">
+ <svg class="wires" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g stroke-width="3" opacity=".34">
+   <path d="M1290 800 1336 250 1382 800M1301 670 1372 670 1310 560 1363 560 1317 460 1355 460 1323 380M1301 670 1363 560M1310 560 1355 460M1336 250 1336 205M1230 300H1442M1246 380H1426M1230 300 1336 262 1442 300M1246 380 1336 345 1426 380"/>
+   <path d="M1234 300v26M1438 300v26M1250 380v26M1422 380v26" stroke-width="7"/>
+  </g>
+  <path stroke-width="2.5" opacity=".34" d="M-20 95Q660 330 1336 205M-20 150Q640 420 1234 326M-20 235Q640 500 1250 406"/>
+  <g class="beams" stroke-width="6" stroke-linecap="round"><path d="M-20 95Q660 330 1336 205"/><path d="M-20 150Q640 420 1234 326"/><path d="M-20 235Q640 500 1250 406"/></g>
+ </svg>
+ <div class="in">
+  <div class="stage">
+   <div>
+    <h1 class="kin">Ahmed Abbas</h1>
+    <p class="lead">Electrical engineer. I design power and lighting for buildings, make solar design software, and work with drones and robots.</p>
+    <div class="row"><a class="btn ih" href="#buildings">See the work</a><a class="btn alt" href="#contact">Contact</a></div>
+   </div>
+   <img src="img/drone.webp" width="746" height="520" alt="Render of my graduation project: a four-rotor drone with its camera gimbal pulled apart below it">
+  </div>
+ </div>
+</header>
+<main>
+<section class="now" id="now"><div class="in">
+ <img src="img/portrait.webp" width="733" height="733" alt="Ahmed Abbas in a high-visibility vest at his desk">
+ <div>
+  <h2>Now designing the electrical systems of a diagnostic centre</h2>
+  <p class="lead">I am working on the electrical design of a diagnostic centre, based on international healthcare facility standards.</p>
+  <p>In a building like this, power and lighting have to serve patients, staff and sensitive equipment at the same time. The project is in progress, so its drawings are not shown here.</p>
+ </div>
+</div></section>
+
+<section class="build" id="buildings"><div class="in">
+ <div class="head"><h2>Building electrical design</h2>
+ <p class="lead">Lighting, power, single-line diagrams, low current and fire alarm to the Saudi electrical code, SBC 401. Below is one sample villa: the drawing, and the same lights for you to switch.</p></div>
+ <div class="duo">
+  <figure><button class="shot"><img src="img/villa-light.webp" width="2200" height="1705" alt="Ground floor lighting layout with circuits, switches and red emergency fittings"></button><figcaption><b>Lighting layout, ground floor</b>Every fitting, switch group and home run. Emergency lights are red.</figcaption></figure>
+  <figure><div class="shell"><svg id="villa" viewBox="280 130 1226 920" role="group" aria-label="Villa ground floor from above. Each room is a light switch."></svg></div>
+   <img id="litsrc" hidden src="img/villa-night.webp" alt=""><img id="offsrc" hidden src="img/villa-off.webp" alt=""><figcaption><b>The same floor at night: switch the rooms</b>Tap a room to turn its lights on or off. A 3D render from the same design.</figcaption></figure>
+ </div>
+ <span class="sr" aria-live="polite" id="lsay"></span><div class="read"><span id="lname">All ground floor lights are on</span><b id="lwatt">1,153 W</b></div>
+ <div class="ctl" id="rooms"></div>
+ <ul class="nums"><li><b class="tick">384 m²</b><span>villa, two floors</span></li><li><b class="tick">41.2 kVA</b><span>maximum demand</span></li><li><b class="tick">5.7 W/m²</b><span>lighting power, limit 10</span></li><li><b class="tick">9</b><span>drawing sheets</span></li></ul>
+ <div class="duo b">
+  <figure><button class="shot"><img loading="lazy" src="img/villa-sld.webp" width="2200" height="1846" alt="Single-line diagram of the main board and two sub-main boards"></button><figcaption><b>Single-line diagram</b>Main board and both floor boards, with every breaker and cable.</figcaption></figure>
+  <figure><button class="shot"><img loading="lazy" src="img/villa-lux.webp" width="1083" height="900" alt="Colour map of light levels in each ground floor room"></button><figcaption><b>Light level check</b>Calculated point by point. Every room meets its target.</figcaption></figure>
+  <figure><button class="shot"><img loading="lazy" src="img/villa-power.webp" width="1800" height="1359" alt="Ground floor power layout with socket and air conditioning circuits"></button><figcaption><b>Power layout</b>Sockets, air conditioning, kitchen and boards.</figcaption></figure>
+  <figure><button class="shot fill"><img loading="lazy" src="img/majlis.webp" width="1200" height="675" alt="Render of the majlis with chandelier, downlights and ceiling cove"></button><figcaption><b>Majlis</b>Chandelier, downlights and a lit ceiling cove.</figcaption></figure>
+  <figure><button class="shot"><img loading="lazy" src="img/office-light.webp" width="1800" height="1354" alt="Lighting layout of a small office"></button><figcaption><b>Office fit-out, about 69 m²</b>LED panels designed for 500 lux at the desks.</figcaption></figure>
+  <figure style="align-self:center"><figcaption><b>What a design package holds</b>AutoCAD and PDF drawings, load and panel schedules, cable and voltage drop checks, a bill of quantities and a design report. It is prepared for review and stamping by a licensed engineer.</figcaption></figure>
+ </div>
+ <p class="note">Sample projects. Architectural backgrounds: villa by LV Design Studio, © 2026 Palanisami Govindasamy, MIT licence; office from floorplan-to-dxf-benchmark by AIWaveRider42, CC BY 4.0, rescaled and simplified. In the renders, architecture and furniture are indicative.</p>
+</div></section>
+
+<section class="built" id="drones"><div class="in">
+ <div><h2>Drone for power lines inspection</h2>
+ <p class="lead">My graduation project in electrical engineering: a four-rotor drone that carries a camera on a gimbal to inspect overhead power lines.</p></div>
+ <figure><button class="shot"><img src="img/built.webp" width="1280" height="780" alt="The finished drone on a black background, with carbon arms, a domed body and the camera gimbal below"></button><figcaption hidden><b>The finished drone</b></figcaption></figure>
+</div></section>
+
+<section class="insp"><div class="in">
+ <div><h2>Inside the gimbal</h2>
+ <p class="lead">The gimbal hangs below the airframe, so the camera can be aimed at the line while the drone flies.</p></div>
+ <div class="parts"><img loading="lazy" src="img/gimbal.webp" width="980" height="570" alt="Exploded view of the gimbal: lens, camera housing, gimbal body and mount">
+  <span style="left:2%;bottom:6%">Camera lens</span><span style="left:42%;bottom:2%">Camera housing</span><span style="right:0;bottom:15%">Gimbal body</span><span style="right:28%;top:2%">Mount to the drone</span></div>
+</div>
+</section>
+
+<section class="field"><img src="img/field.webp" width="1280" height="960" alt="Ahmed Abbas holding a drone controller in a green crop field while an agricultural spraying drone flies beside him">
+ <div class="in"><h2>Agricultural drone operator</h2><p class="lead">I have also worked in the field, operating drones for agriculture.</p></div></section>
+
+<section class="fuse" id="fuse"><div class="in">
+ <div class="head"><div class="logo"><img src="img/fuse-logo.png" width="900" height="366" alt="Fuse, Solar Energy Systems"></div>
+ <div><h2>Fuse, my solar brand and its design app</h2><p class="lead">I created the Fuse Solar System Designer. Enter the loads, the inverter and the batteries, and it sizes the panels, cables and every protection device, then draws the system.</p></div></div>
+ <h3 class="sub">Real work, done by Fuse</h3>
+ <div class="site">
+  <div class="shots">
+   <figure class="wide"><button class="shot fill"><img loading="lazy" src="img/fuse-system.webp" width="1600" height="1286" alt="The finished system on a wall: house board, breaker box, inverter with its display on, and battery, with the Done by Fuse stamp"></button><figcaption><b>The finished system</b>Breaker box, inverter and battery, wired and running.</figcaption></figure>
+   <figure><button class="shot fill"><img loading="lazy" src="img/fuse-roof.webp" width="1100" height="825" alt="Red steel frame for solar panels standing on a flat roof at dusk"></button><figcaption><b>Roof frame</b>Steel frame, before the panels.</figcaption></figure>
+   <figure><button class="shot fill"><img loading="lazy" src="img/fuse-board.webp" width="1100" height="825" alt="Open breaker box with four blue breakers and a display reading 231 volts"></button><figcaption><b>Breaker board</b>Labelled, with live volts and amps.</figcaption></figure>
+  </div>
+  <figure><div class="wall" id="wall"><img loading="lazy" src="img/fuse-before.webp" width="800" height="1422" alt="Inverter and battery on a dark wall before power-up, lit by a phone"><img class="after" loading="lazy" src="img/fuse-after.webp" width="800" height="1422" alt="The same wall finished, with the inverter display on"><img class="stamp" loading="lazy" src="img/fuse-stamp.webp" width="480" height="480" alt="Stamp: Done by Fuse"></div>
+   <div class="ctl"><button id="power" aria-pressed="false">Switch on</button></div><figcaption><b>Before and after power-up</b>Two photos of the same wall.</figcaption></figure>
+  <figure><video controls playsinline preload="none" poster="img/fuse-film.webp" width="540" height="960" src="img/fuse-film.mp4" aria-label="Fuse film: the design app, then the real installation, 44 seconds"></video><figcaption><b>From design to power-on, in 44 seconds</b>The app at work, then the real job.</figcaption></figure>
+ </div>
+ <h3 class="sub">The design app</h3>
+ <div class="duo">
+  <figure><button class="shot"><img loading="lazy" src="img/fuse-app.webp" width="1800" height="1125" alt="Fuse Solar System Designer showing loads, a system summary and passed checks"></button><figcaption><b>Solar System Designer</b>A Windows app that works offline, in Arabic and English. It checks string voltage, battery capacity and inverter power, and saves a full report.</figcaption></figure>
+  <figure><button class="shot"><img loading="lazy" src="img/fuse-2d.webp" width="1900" height="1228" alt="Wiring diagram generated by the app"></button><figcaption><b>Wiring diagram from the app</b>Fuses, breakers, surge protection and earthing, drawn from the same inputs.</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="robofeat"><div class="in">
+ <div class="chan"><div><h2>RoboFeat on YouTube</h2><p class="lead">My channel gives a robot one challenge per video, then explains the code and why it worked or failed. Earlier videos teach ROS 2 and OpenCV.</p><a class="btn ih" href="https://www.youtube.com/@DIY-rl9tj">Open the channel</a></div>
+  <figure><video controls playsinline preload="none" poster="img/yt-intro.webp" width="960" height="540" src="img/yt-intro.mp4" aria-label="RoboFeat channel intro, 16 seconds"></video><figcaption><b>Channel intro, 16 seconds</b>All robots are simulated; some clips are sped up. Robot dog: Spot model by Greg McKechnie, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed.</figcaption></figure></div>
+ <div class="vids">
+  <a href="https://www.youtube.com/watch?v=kzze_AUEp-o"><img loading="lazy" src="img/yt-sumo.webp" width="800" height="450" alt="">4 Sumo Robots, 4 Brains: Only One Survives</a>
+  <a href="https://www.youtube.com/watch?v=g-w6-HwpxVQ"><img loading="lazy" src="img/yt-park.webp" width="800" height="450" alt="">How Small a Gap Can a Robot Car Park In?</a>
+  <a href="https://www.youtube.com/watch?v=r89j3jGJ34A"><img loading="lazy" src="img/yt-maze.webp" width="800" height="450" alt="">Can This Robot Escape a Maze It Has Never Seen?</a>
+  <a href="https://www.youtube.com/watch?v=jR6PVesb760"><img loading="lazy" src="img/yt-pid.webp" width="800" height="450" alt="">PID Controller Explained: Watch a Drone Learn to Hover</a>
+ </div>
+ <ul class="more"><li><a href="https://www.youtube.com/watch?v=TL_UyEli0FE">ROS 2 SLAM mapping: build and save maps</a></li><li><a href="https://www.youtube.com/watch?v=jJ7qswVspX0">Autonomous navigation with Nav2</a></li><li><a href="https://www.youtube.com/watch?v=rouc60HhMFg">Motion detection and tracking with OpenCV</a></li></ul>
+</div></section>
+
+<section class="path" id="background"><div class="in">
+ <div class="head"><h2>Background</h2></div>
+ <dl><div><dt>Now</dt><dd>Electrical engineer<span>Diagnostic centre project and building electrical design</span></dd></div>
+ <div><dt>May 2025 to Sep 2026</dt><dd>Research and development engineer<span>Wave for Engineering Solutions</span></dd></div>
+ <div><dt>2022 to 2023</dt><dd>Drone operator and field service</dd></div>
+ <div><dt>2022</dt><dd>B.Sc. Electrical Engineering (Control)<span>Sudan University of Science and Technology</span></dd></div>
+ <div><dt>Tools</dt><dd>AutoCAD, Python, ROS 2, OpenCV, ArduPilot, Gazebo</dd></div>
+ <div><dt>Languages</dt><dd>Arabic and English</dd></div></dl>
+</div></section>
+</main>
+<footer id="contact"><div class="in">
+ <div><h2>Have a project in mind?</h2><p class="lead">For a building, send the architectural plan as DWG or PDF. For anything else, a short message is enough.</p><a class="btn ih" href="https://wa.me/250792466554">Message me on WhatsApp</a></div>
+ <address><a href="https://wa.me/250792466554"><span>WhatsApp, messages only</span>+250 792 466 554</a><a href="mailto:eng.ahmed.elect@gmail.com"><span>Email</span>eng.ahmed.elect@gmail.com</a><a href="https://www.linkedin.com/in/ahmed-abbas-3294b4184"><span>LinkedIn</span>ahmed-abbas-3294b4184</a><a href="https://www.youtube.com/@DIY-rl9tj"><span>YouTube</span>RoboFeat</a></address>
+</div></footer>
+<dialog id="view" aria-labelledby="cap"><div class="bar"><span id="cap"></span><div><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Close</button></div></div><div class="pan"><img id="pic" alt=""></div></dialog>
+<script>
+{
+  const $ = i => document.getElementById(i), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  // section links show where you are
+  const links = [...document.querySelectorAll('nav a')], secs = links.map(a => document.querySelector(a.hash));
+  const where = () => { let k = -1; secs.forEach((x, i) => { if (x.getBoundingClientRect().top < innerHeight * .4) k = i; });
+    if (innerHeight + scrollY > document.documentElement.scrollHeight - 4) k = secs.length - 1;
+    $('prog').style.transform = `scaleX(${scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight)})`;
+    links.forEach((a, i) => i === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); };
+  addEventListener('scroll', where, { passive: true }); where();
+
+  // ---- adapted from Magic UI (React) to plain JavaScript ----
+  // number ticker: counts to the new value; data-v always holds the true one
+  const tick = (el, to, from) => {
+    const n = t => parseFloat(t.replace(/,/g, '')) || 0, num = to.match(/[\d.,]+/)[0], dp = (num.split('.')[1] || '').length;
+    const a = from ?? n(el.textContent), b = n(num), put = x => { el.textContent = to.replace(num, x.toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp })); };
+    el.dataset.v = to; cancelAnimationFrame(el.raf);
+    if (calm || a === b) return void (el.textContent = to);
+    const t0 = performance.now(), run = t => { const k = Math.min(1, Math.max(0, (t - t0) / 900)); if (k < 1) { put(a + (b - a) * (1 - 2 ** (-10 * k))); el.raf = requestAnimationFrame(run); } else el.textContent = to; };
+    put(a); el.raf = requestAnimationFrame(run);
+  };
+  // blur fade and first count, once, when scrolled into view
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; seen.unobserve(e.target);
+    e.target.classList.contains('tick') ? tick(e.target, e.target.textContent, 0) : e.target.classList.add('in-view'); }), { rootMargin: '0px 0px -40px' });
+  document.querySelectorAll('.tick').forEach(e => seen.observe(e));
+  if (!calm) document.querySelectorAll('.duo figure,.vids a').forEach(e => { e.classList.add('fade'); e.style.setProperty('--d', [...e.parentNode.children].indexOf(e) % 4 * .08 + 's'); seen.observe(e); });
+  // kinetic text: letters widen under the pointer
+  document.querySelectorAll('.kin').forEach(h => { const t = h.textContent; let i = 0;
+    h.innerHTML = `<b class="sr">${t}</b>` + t.split(' ').map(w => `<span aria-hidden="true">${[...w].map(c => `<i style="--i:${i++}">${c}</i>`).join('')}</span>`).join(' '); });
+  document.querySelectorAll('.ih').forEach(b => { b.dataset.t = b.textContent; b.innerHTML = `<span>${b.textContent}</span>`; });
+  // animated beam: a gradient that slides along a line
+  let gid = 0;
+  const beam = (w, len, dur, delay, colour) => { const id = 'beam' + gid++, a = (n, f, t) => `<animate attributeName="${n}" values="${f};${t};${t}" keyTimes="0;.7;1" calcMode="spline" keySplines=".4 0 .4 1;0 0 1 1" dur="${dur}s" begin="${delay}s" repeatCount="indefinite"/>`;
+    return [id, `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${-len}" x2="0" y1="0" y2="0"><stop stop-color="${colour}" stop-opacity="0"/><stop offset=".7" stop-color="${colour}"/><stop offset="1" stop-color="${colour}" stop-opacity="0"/>${a('x1', -len, w)}${a('x2', 0, w + len)}</linearGradient>`]; };
+  const wires = document.querySelector('.wires .beams');
+  if (calm) wires.remove(); else { let defs = ''; [...wires.children].forEach((x, i) => { const [id, g] = beam(1340, 320, 4.5, i * .9, '#15191c'); defs += g; x.setAttribute('stroke', `url(#${id})`); }); wires.insertAdjacentHTML('afterbegin', `<defs>${defs}</defs>`); }
+  // lens: magnifies a drawing under the mouse
+  document.querySelectorAll('.shot:not(.fill)').forEach(b => { let l; const Z = 2.6, r = 105, im = b.querySelector('img');
+    const move = e => { if (e.pointerType !== 'mouse') return; const q = im.getBoundingClientRect(), x = e.clientX - q.left, y = e.clientY - q.top;
+      if (!l) { l = document.createElement('div'); l.className = 'lens'; const c = im.cloneNode(); c.alt = ''; c.className = 'big'; c.loading = 'eager'; l.append(c); b.append(l); }
+      const c = l.firstChild.style; l.style.left = x - r + 'px'; l.style.top = y - r + 'px'; c.width = q.width * Z + 'px'; c.height = q.height * Z + 'px'; c.left = r - x * Z + 'px'; c.top = r - y * Z + 'px'; };
+    b.addEventListener('pointermove', move); b.addEventListener('pointerleave', () => { l?.remove(); l = null; }); });
+
+  // the first drone leans towards the pointer
+  const hero = document.querySelector('.hero'), dr = hero.querySelector('.stage>img');
+  if (!calm) hero.addEventListener('pointermove', e => { dr.style.rotate = ((e.clientX / innerWidth - .5) * 9).toFixed(2) + 'deg'; });
+
+  // villa: installed lighting watts per room come from the design file (design/lighting.json)
+  const R = [['Majlis', 261, '172 172 312 108 390 203 247 278'], ['Living', 252, '312 108 420 57 507 138 390 203'], ['Dining', 116, '420 57 502 17 595 94 507 138'],
+    ['Hall and stair', 126, '247 278 390 203 507 138 595 94 625 115 562 152 478 198 395 244 270 314'], ['Kitchen', 148, '270 314 395 244 475 342 343 423'],
+    ['Maid room', 78, '395 244 478 198 560 290 475 342'], ['Guest bedroom', 78, '478 198 562 152 642 234 560 290'],
+    ['Store', 22, '562 152 625 115 667 152 605 190'], ['Electrical room', 72, '605 190 667 152 715 186 642 234']];
+  const path = t => 'M' + t.split(' ').map(n => n * 2).join(' ') + 'z', lit = R.map(() => true), villa = $('villa');
+  const pic = i => `<image href="" data-i="${i}" y="150" width="1600" height="900"/>`;
+  villa.innerHTML = '<defs>' + R.map((r, i) => `<clipPath id="c${i}"><path transform="translate(0 150)" d="${path(r[2])}"/></clipPath>`).join('') +
+    `<clipPath id="cx"><path clip-rule="evenodd" d="M0 0H1600V1200H0z${path('172 172 502 17 715 186 343 423').replace(/(\d+) (\d+)/g, (m, x, y) => x + ' ' + (+y + 150))}"/></clipPath></defs>` +
+    pic('offsrc') + `<g class="room" id="out" style="pointer-events:none"><g clip-path="url(#cx)">${pic('litsrc')}</g></g>` +
+    R.map((r, i) => `<g class="room" data-r="${i}"><g clip-path="url(#c${i})">${pic('litsrc')}</g><path transform="translate(0 150)" d="${path(r[2])}"/></g>`).join('');
+  villa.querySelectorAll('image').forEach(m => m.setAttribute('href', $(m.dataset.i).src));
+  $('rooms').innerHTML = R.map((r, i) => `<button data-r="${i}">${r[0]}</button>`).join('') + '<button class="go" id="all"></button>';
+  const show = () => {
+    R.forEach((r, i) => document.querySelectorAll(`[data-r="${i}"]`).forEach(e => { e.classList.toggle('on', lit[i]); if (e.tagName === 'BUTTON') e.setAttribute('aria-pressed', lit[i]); }));
+    const n = lit.filter(Boolean).length; $('out').classList.toggle('on', n > 0);
+    tick($('lwatt'), R.reduce((a, r, i) => a + (lit[i] ? r[1] : 0), 0).toLocaleString('en-US') + ' W');
+    $('lname').textContent = n === R.length ? 'All ground floor lights are on' : n ? `Lighting load with ${n} of ${R.length} areas lit` : 'Everything is off';
+    $('lsay').textContent = $('lname').textContent + ', ' + $('lwatt').dataset.v;
+    $('all').textContent = n ? 'All off' : 'All on';
+  };
+  for (const box of [villa, $('rooms')]) box.addEventListener('click', e => { const t = e.target.closest('[data-r]'); if (t) { lit[t.dataset.r] = !lit[t.dataset.r]; show(); } });
+  $('all').onclick = () => { lit.fill(!lit.some(Boolean)); show(); }; show();
+
+  // inverter wall: before and after power-up
+  $('power').onclick = e => { const on = $('wall').classList.toggle('on'); e.target.setAttribute('aria-pressed', on); e.target.textContent = on ? 'Switch off' : 'Switch on'; };
+
+  // drawings open large; arrows step through them, a click zooms
+  const v = $('view'), p = $('pic'), shots = [...document.querySelectorAll('.shot')]; let cur = 0;
+  const open = k => { cur = (k + shots.length) % shots.length; const i = shots[cur].querySelector('img'); p.className = ''; p.src = i.src; p.alt = i.alt; $('cap').textContent = shots[cur].parentNode.querySelector('b').textContent; };
+  shots.forEach((b, k) => { b.setAttribute('aria-label', 'Enlarge: ' + b.parentNode.querySelector('b').textContent); b.onclick = () => { open(k); v.showModal(); }; });
+  $('prev').onclick = () => open(cur - 1); $('next').onclick = () => open(cur + 1);
+  v.onkeydown = e => { if (e.key === 'ArrowRight') open(cur + 1); if (e.key === 'ArrowLeft') open(cur - 1); };
+  p.onclick = e => {
+    const r = p.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    if (p.classList.toggle('big')) p.parentNode.scrollTo(p.offsetWidth * x - p.parentNode.clientWidth / 2, p.offsetHeight * y - p.parentNode.clientHeight / 2);
+  };
+  $('shut').onclick = () => v.close();
+  v.onclick = e => { if (e.target === v) v.close(); };
+}
+</script>
+</body>
+</html>
